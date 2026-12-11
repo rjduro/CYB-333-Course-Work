@@ -1,0 +1,12 @@
+2026-11-18 08:02:11 sshd[812]: Accepted publickey for alice from 192.168.1.25 port 44112 ssh2
+2026-11-18 08:05:47 sshd[830]: Failed password for invalid user admin from 203.0.113.45 port 51234 ssh2
+2026-11-18 08:05:52 sshd[830]: Failed password for root from 198.51.100.23 port 51235 ssh2
+2026-11-18 08:06:10 sshd[832]: Failed password for admin from 203.0.113.45 port 51236 ssh2
+2026-11-18 08:06:44 sshd[837]: Failed password for admin from 203.0.113.45 port 51237 ssh2
+2026-11-18 08:07:01 sshd[840]: message repeated 3 times: [ Failed password for admin from 203.0.113.45]
+2026-11-18 08:07:15 sudo: pam_unix(sudo:auth): authentication failure; logname=alice uid=1000 euid=0 tty=/dev/pts/0 ruser=alice rhost= user=alice
+2026-11-18 08:08:02 webapp[2210]: Permission denied while opening /var/www/private/config.env
+2026-11-18 08:08:40 webapp[2210]: Unauthorized access attempt to /admin by bob@example.com
+2026-11-18 08:09:12 sshd[852]: Accepted password for alice from 192.168.1.25 port 51240 ssh2
+2026-11-18 08:10:05 sshd[860]: Account locked for user admin after too many failed login attempts
+2026-11-18 08:11:30 cron[900]: (root) CMD (/usr/sbin/logrotate /etc/logrotate.conf)
